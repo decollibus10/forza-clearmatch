@@ -1,14 +1,21 @@
-# FORZA ClearMatch
+# 🤝 FORZA ClearMatch
 
-FORZA ClearMatch is the new focused product for **FORZA CAPITAL PARTNERS LLC**: an NJ-first MCA broker marketplace and merchant deal-room dashboard.
+**FORZA ClearMatch is a web app for New Jersey small business owners who are comparing merchant cash advance offers, and for the brokers who help them.** A merchant cash advance (MCA) is a lump sum a business receives up front and pays back from its future sales.
 
-The old owner-funded launch kit, WordPress theme, investor deck, AI audit offer, static export, and newsletter tooling have been removed from the active project. The repo now centers on three surfaces:
+FORZA ClearMatch is the focused product for **FORZA CAPITAL PARTNERS LLC**: an NJ-first MCA broker marketplace and merchant deal-room dashboard.
 
-- Public acquisition funnels for Meta and Google traffic.
-- A merchant dashboard for MCA offer comparison, document status, renewal/payoff tracking, and outside-offer review.
-- An internal admin deal desk for lead review, funder shopping, offer entry, and publish/unpublish controls.
+## 💡 Why it matters
 
-## Offer
+Cash advance offers can be hard to compare, because fees are often shown as a "factor rate" instead of an interest rate. ClearMatch puts offers side by side and does the math, so a business owner can see what each offer really costs.
+
+## ✅ What it does
+
+- 📣 **Public landing pages** for visitors arriving from Meta and Google ads.
+- 📊 **Merchant dashboard:** compare MCA offers side by side, track document status, follow renewals and payoffs, and get a second look at outside offers.
+- 🧮 **Factor rate calculator** and an offer decoder that explain the cost of an offer.
+- 🗂️ **Admin deal desk (internal):** review leads, shop deals to funders, enter offers, and publish or unpublish them.
+
+## 💵 Offer
 
 **FORZA ClearMatch** costs **$500/month**.
 
@@ -16,17 +23,7 @@ Merchants get a private MCA offer dashboard, deal shopping through funding partn
 
 If a merchant funds through FORZA, FORZA may receive or retain a broker fee capped at **1% of the funded amount**.
 
-## Tech Stack
-
-- Next.js App Router
-- React
-- Cloudflare Workers via OpenNext
-- Supabase Auth with email magic links
-- Supabase Postgres as the source of truth
-- Supabase Storage for merchant documents
-- Row Level Security on public tables and document objects
-
-## Local Setup
+## 🚀 How to run it
 
 ```bash
 npm install
@@ -57,7 +54,19 @@ Paid funnel pages:
 /funnels/factor-rate-calculator-nj
 ```
 
-## Supabase
+## 🔧 For developers
+
+### Tech stack
+
+- Next.js App Router
+- React
+- Cloudflare Workers via OpenNext
+- Supabase Auth with email magic links
+- Supabase Postgres as the source of truth
+- Supabase Storage for merchant documents
+- Row Level Security on public tables and document objects
+
+### Supabase
 
 Start local Supabase:
 
@@ -81,7 +90,7 @@ set role = 'admin'
 where user_id = '<auth-user-id>';
 ```
 
-## Checks
+### Checks
 
 ```bash
 npm run typecheck
@@ -91,7 +100,7 @@ npm run env:check:deploy
 npm run check:deploy
 ```
 
-## Cloudflare Workers
+### Cloudflare Workers
 
 The production target is Cloudflare Workers using `@opennextjs/cloudflare`.
 
@@ -113,7 +122,7 @@ npm run smoke:worker
 npm run smoke:prod
 ```
 
-## Ad Engine
+### Ad engine
 
 Add browser analytics IDs only when ready to test live tags:
 
@@ -132,10 +141,14 @@ META_CAPI_GRAPH_API_VERSION=v24.0
 META_CAPI_TEST_EVENT_CODE=
 ```
 
-## Launch Guardrails
+### Launch guardrails
 
 - NJ-first until counsel approves broader state routing.
 - Public forms collect business basics only.
 - Sensitive documents are uploaded after login.
 - Ads promote dashboard transparency and offer comparison, not guaranteed approval or instant funding.
 - Counsel must review broker disclosures, paid-ad copy, commercial-financing obligations, privacy language, and document workflows before paid traffic.
+
+---
+
+🏷️ **Keywords:** fintech, merchant cash advance, MCA, small business funding, marketplace, deal room, Next.js, React, TypeScript, Supabase, Cloudflare Workers, SaaS
