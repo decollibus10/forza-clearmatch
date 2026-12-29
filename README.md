@@ -10,12 +10,12 @@ Cash advance offers can be hard to compare, because fees are often shown as a "f
 
 ## ✅ What it does
 
-- 📣 **Public landing pages** for visitors arriving from Meta and Google ads.
-- 📊 **Merchant dashboard:** compare MCA offers side by side, track document status, follow renewals and payoffs, and get a second look at outside offers.
-- 🧮 **Factor rate calculator** and an offer decoder that explain the cost of an offer.
-- 🗂️ **Admin deal desk (internal):** review leads, shop deals to funders, enter offers, and publish or unpublish them.
+- **Public landing pages** for visitors arriving from Meta and Google ads.
+- **Merchant dashboard:** compare MCA offers side by side, track document status, follow renewals and payoffs, and get a second look at outside offers.
+- **Factor rate calculator** and an offer decoder that explain the cost of an offer.
+- **Admin deal desk (internal):** review leads, shop deals to funders, enter offers, and publish or unpublish them.
 
-## 💵 Offer
+## Offer
 
 **FORZA ClearMatch** costs **$500/month**.
 
@@ -23,7 +23,7 @@ Merchants get a private MCA offer dashboard, deal shopping through funding partn
 
 If a merchant funds through FORZA, FORZA may receive or retain a broker fee capped at **1% of the funded amount**.
 
-## 🚀 How to run it
+## How to run it
 
 ```bash
 npm install
@@ -54,7 +54,7 @@ Paid funnel pages:
 /funnels/factor-rate-calculator-nj
 ```
 
-## 🔧 For developers
+## For developers
 
 ### Tech stack
 
@@ -151,4 +151,4 @@ META_CAPI_TEST_EVENT_CODE=
 
 ---
 
-🏷️ **Keywords:** fintech, merchant cash advance, MCA, small business funding, marketplace, deal room, Next.js, React, TypeScript, Supabase, Cloudflare Workers, SaaS
+**Keywords:** fintech, merchant cash advance, MCA, small business funding, marketplace, deal room, Next.js, React, TypeScript, Supabase, Cloudflare Workers, SaaS

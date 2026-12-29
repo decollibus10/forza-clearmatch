@@ -4,9 +4,9 @@ Last updated: 2026-05-05
 
 ## What This Forecast Uses
 
-- Live workspace state in `/Users/moof/Projects/Forza Capital LLC Business Workspace/ForzaVentures`
+- Live workspace state in `~/Projects/Forza Capital LLC Business Workspace/ForzaVentures`
 - Current FORZA launch and ad-ops docs
-- Installed global skill inventory under `/Users/moof/.codex/skills`
+- Installed global skill inventory under `~/.codex/skills`
 - Prior workflow memory across FORZA, FaithNearby, Resume and Career Builder, hireme-pls.com, Ecommerce 101, and dealership-targeting work
 
 ## Already Covered Well
@@ -27,7 +27,7 @@ These do not need to be re-predicted because they already exist globally:
 
 Workspace-local coverage created after this map:
 
-- `operator-handoff-snapshot` at `/Users/moof/Projects/codex-skills/operator-handoff-snapshot` (created 2026-05-09 as a fallback because this automation environment cannot write to `/Users/moof/.codex/skills`)
+- `operator-handoff-snapshot` at `~/Projects/codex-skills/operator-handoff-snapshot` (created 2026-05-09 as a fallback because this automation environment cannot write to `~/.codex/skills`)
 
 ## Next Skills To Build
 

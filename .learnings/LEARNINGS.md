@@ -19,7 +19,7 @@ Corrections, insights, and knowledge gaps captured during development.
 Verify the current nested repo state before acting on stale FORZA automation memory.
 
 ### Details
-The active FORZA app repo is `/Users/moof/Projects/Forza Capital LLC Business Workspace/ForzaVentures`. Automation memory from earlier runs referenced an existing `.learnings` journal and `outputs/codex-skills/SKILL_PROGRESSION_MAP.md`, but the current filesystem did not contain those artifacts. Future self-improvement runs should trust live repo inspection over older automation notes when deciding whether to create skills, validate skill packs, or append learning entries.
+The active FORZA app repo is `~/Projects/Forza Capital LLC Business Workspace/ForzaVentures`. Automation memory from earlier runs referenced an existing `.learnings` journal and `outputs/codex-skills/SKILL_PROGRESSION_MAP.md`, but the current filesystem did not contain those artifacts. Future self-improvement runs should trust live repo inspection over older automation notes when deciding whether to create skills, validate skill packs, or append learning entries.
 
 ### Suggested Action
 Start self-improvement runs by checking `pwd`, `git rev-parse --show-toplevel`, `.learnings/`, `AGENTS.md`, and any referenced skill-pack paths before editing.

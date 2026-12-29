@@ -18,7 +18,7 @@ remain blocked.
 
 ### Green local gates
 
-- `node /Users/moof/.codex/skills/forza-launch-operator/scripts/forza-preflight.mjs /Users/moof/Projects/Forza\ Capital\ LLC\ Business\ Workspace/ForzaVentures`
+- `node ~/.codex/skills/forza-launch-operator/scripts/forza-preflight.mjs ~/Projects/Forza\ Capital\ LLC\ Business\ Workspace/ForzaVentures`
 - `npm run env:check`
 - `npm run typecheck`
 - `npm run lint`

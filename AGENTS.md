@@ -6,7 +6,7 @@ This repo is FORZA ClearMatch, a Next.js App Router app deployed to Cloudflare W
 
 ## Working Defaults
 
-- Run commands from the repo root: `/Users/moof/Projects/Forza Capital LLC Business Workspace/ForzaVentures`.
+- Run commands from the root of the repository.
 - Prefer the checked-in npm scripts over ad hoc commands.
 - For Supabase CLI tasks, use the repo scripts or `npx supabase ...`; do not assume a globally installed `supabase` binary.
 - Do not use local `localhost` or `127.0.0.1` Supabase values for production Worker builds. The deploy wrappers inject public Worker vars from `wrangler.jsonc`.
@@ -119,5 +119,5 @@ Use these plugins first when the work fits their lane, and keep exploring newly 
 
 - Treat `npm run check:deploy` as the main pre-deploy verification path; it runs app checks, a Worker dry run, and bundle env validation.
 - Keep `SUPABASE_SERVICE_ROLE_KEY` server-only. Never expose it as a `NEXT_PUBLIC_` variable.
-- Before paid traffic changes, review [`docs/QA_CHECKLIST.md`](/Users/moof/Projects/Forza%20Capital%20LLC%20Business%20Workspace/ForzaVentures/docs/QA_CHECKLIST.md) and [`docs/LAUNCH_RUNBOOK.md`](/Users/moof/Projects/Forza%20Capital%20LLC%20Business%20Workspace/ForzaVentures/docs/LAUNCH_RUNBOOK.md).
-- Before ads and traffic, verify funnel pages/events in [`docs/AD_PIPELINES.md`](/Users/moof/Projects/Forza%20Capital%20LLC%20Business%20Workspace/ForzaVentures/docs/AD_PIPELINES.md): `/funnels/offer-dashboard-nj`, `/funnels/compare-mca-offers-nj`, `/funnels/mca-second-opinion-nj`, `/funnels/factor-rate-calculator-nj`, and events `lead_submitted`, `calculator_lead`, `dashboard_started`.
+- Before paid traffic changes, review [`docs/QA_CHECKLIST.md`](docs/QA_CHECKLIST.md) and [`docs/LAUNCH_RUNBOOK.md`](docs/LAUNCH_RUNBOOK.md).
+- Before ads and traffic, verify funnel pages/events in [`docs/AD_PIPELINES.md`](docs/AD_PIPELINES.md): `/funnels/offer-dashboard-nj`, `/funnels/compare-mca-offers-nj`, `/funnels/mca-second-opinion-nj`, `/funnels/factor-rate-calculator-nj`, and events `lead_submitted`, `calculator_lead`, `dashboard_started`.
